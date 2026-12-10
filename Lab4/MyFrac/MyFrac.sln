@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33723.286
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyFrac", "MyFrac.csproj", "{B936B8BE-37B0-46B5-9033-C922F4251CC0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B936B8BE-37B0-46B5-9033-C922F4251CC0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B936B8BE-37B0-46B5-9033-C922F4251CC0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B936B8BE-37B0-46B5-9033-C922F4251CC0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B936B8BE-37B0-46B5-9033-C922F4251CC0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6CA3A733-B92B-4E5D-9F61-4753BA25C9AB}
+	EndGlobalSection
+EndGlobal
